@@ -60,5 +60,3 @@ This will open a local Streamlit server (usually http://localhost:8501) where yo
 ## License
 
 See the `LICENSE` file in the repository root.
-# Language-Translator
-# language-translator

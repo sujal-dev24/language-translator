@@ -31,7 +31,12 @@ python -m venv .venv
 
 # upgrade pip and install dependencies
 python -m pip install --upgrade pip
-pip install streamlit deep-translator
+
+# Preferred: install from the included requirements file
+pip install -r requirements.txt
+
+# (Alternative) install packages individually
+# pip install streamlit deep-translator
 
 # run the Streamlit app
 streamlit run google-trans.py
